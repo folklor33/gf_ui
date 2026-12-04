@@ -1,0 +1,29 @@
+name: release-zip
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Zipper chaque dossier
+        run: |
+          for d in default_vanilla trap_world vlik_dark; do
+            (cd "$d" && zip -r "../$d.zip" .)
+          done
+
+      - name: Recréer la release "latest"
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete latest --cleanup-tag -y || true
+          gh release create latest ./*.zip \
+            --target "$GITHUB_SHA" \
+            --title "latest (${GITHUB_SHA::7})" \
+            --notes "Commit ${GITHUB_SHA}"
