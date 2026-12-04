@@ -1,0 +1,98 @@
+<?xml version="1.0" ?>
+<Root_Node UI_File_Name="ExtendableMessageBoard.xml">
+	<Style Style="65536" />
+	<BaseWndProperty WindowID="1" WindowLeft="-4" WindowTop="13" WindowHeight="341" WindowWidth="18">
+		<BackGroundMap BGmap="Slot32.dds" />
+		<Container_Node Child_Cnt="13">
+			<Style CtrlType="268435456" />
+			<BaseWndProperty WindowID="2" WindowLeft="12" WindowTop="-133" WindowHeight="394" WindowWidth="132">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="4" NorUVTop="10" NorUVWidth="1" NorUVHeight="1" />
+				</BackGroundMap>
+			</BaseWndProperty>
+			<Style CtrlType="268435456" />
+			<BaseWndProperty WindowID="3" WindowLeft="0" WindowTop="-120" WindowHeight="17" WindowWidth="106">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="256" NorUVTop="424" NorUVWidth="17" NorUVHeight="1" />
+				</BackGroundMap>
+			</BaseWndProperty>
+			<Style CtrlType="268435456" />
+			<BaseWndProperty WindowID="4" WindowLeft="0" WindowTop="-133" WindowHeight="17" WindowWidth="13">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="256" NorUVTop="411" NorUVWidth="17" NorUVHeight="13" />
+				</BackGroundMap>
+			</BaseWndProperty>
+			<Style CtrlType="268435456" />
+			<BaseWndProperty WindowID="5" WindowLeft="0" WindowTop="-14" WindowHeight="17" WindowWidth="13">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="256" NorUVTop="425" NorUVWidth="17" NorUVHeight="13" />
+				</BackGroundMap>
+			</BaseWndProperty>
+			<Style CtrlType="268435456" />
+			<BaseWndProperty WindowID="6" WindowHeight="341" WindowWidth="18">
+				<BackGroundMap BGmap="uiobj18.dds">
+					<NorUV NorUVLeft="1028" NorUVTop="690" NorUVWidth="341" NorUVHeight="18" />
+				</BackGroundMap>
+			</BaseWndProperty>
+			<Style CtrlType="268435456" />
+			<BaseWndProperty WindowID="7" WindowHeight="0" WindowWidth="0">
+				<BackGroundMap BGmap="Slot32.dds" />
+			</BaseWndProperty>
+			<Style CtrlType="262144" />
+			<BaseWndProperty WindowID="10" WindowLeft="2" WindowTop="2" WindowHeight="13" WindowWidth="15">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="601" NorUVTop="134" NorUVWidth="13" NorUVHeight="15" />
+				</BackGroundMap>
+				<ButtonNode BtnState="0">
+					<FocusUV FocusUVLeft="615" FocusUVTop="134" FocusUVWidth="13" FocusUVHeight="15" />
+					<DownUV DownUVLeft="629" DownUVTop="134" DownUVWidth="13" DownUVHeight="15" />
+				</ButtonNode>
+			</BaseWndProperty>
+			<Style CtrlType="262144" />
+			<BaseWndProperty WindowID="11" WindowLeft="2" WindowTop="-131" WindowHeight="13" WindowWidth="9">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="660" NorUVTop="64" NorUVWidth="13" NorUVHeight="9" />
+				</BackGroundMap>
+				<ButtonNode BtnState="0">
+					<FocusUV FocusUVLeft="674" FocusUVTop="64" FocusUVWidth="13" FocusUVHeight="9" />
+					<DownUV DownUVLeft="688" DownUVTop="64" DownUVWidth="13" DownUVHeight="9" />
+					<DisableUV DisableUVLeft="688" DisableUVTop="64" DisableUVWidth="13" DisableUVHeight="9" />
+				</ButtonNode>
+			</BaseWndProperty>
+			<Style CtrlType="262144" />
+			<BaseWndProperty WindowID="12" WindowLeft="2" WindowTop="-12" WindowHeight="13" WindowWidth="9">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="702" NorUVTop="64" NorUVWidth="13" NorUVHeight="9" />
+				</BackGroundMap>
+				<ButtonNode BtnState="0">
+					<FocusUV FocusUVLeft="716" FocusUVTop="64" FocusUVWidth="13" FocusUVHeight="9" />
+					<DownUV DownUVLeft="730" DownUVTop="64" DownUVWidth="13" DownUVHeight="9" />
+					<DisableUV DisableUVLeft="730" DisableUVTop="64" DisableUVWidth="13" DisableUVHeight="9" />
+				</ButtonNode>
+			</BaseWndProperty>
+			<Style CtrlType="2097152" />
+			<BaseWndProperty WindowID="20" WindowLeft="4" WindowTop="-120" WindowHeight="9" WindowWidth="106" Visible="1">
+				<BackGroundMap BGmap="main.dds" />
+				<TrackNode>
+					<ThumbUV ThumbUVLeft="1" ThumbUVTop="10" ThumbUVWidth="1" ThumbUVHeight="1" />
+				</TrackNode>
+			</BaseWndProperty>
+			<Style CtrlType="16777216" />
+			<BaseWndProperty WindowID="21" WindowLeft="20" WindowTop="-128" WindowHeight="383" WindowWidth="132">
+				<BackGroundMap BGmap="Slot32.dds" />
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<EditNode ReadOnly="1" />
+				<MultiEditNode />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" />
+			<BaseWndProperty WindowID="22" WindowLeft="20" WindowTop="9" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="0" MultiLine="0" />
+			</BaseWndProperty>
+			<Style CtrlType="268435456" />
+			<BaseWndProperty WindowID="30" WindowLeft="20" WindowTop="0" WindowHeight="383" WindowWidth="132">
+				<BackGroundMap BGmap="Slot32.dds" />
+			</BaseWndProperty>
+		</Container_Node>
+	</BaseWndProperty>
+</Root_Node>

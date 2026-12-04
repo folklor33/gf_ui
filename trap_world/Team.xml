@@ -1,0 +1,331 @@
+<?xml version="1.0" ?>
+<Root_Node UI_File_Name="Team.xml">
+	<Style Style="65536" />
+	<BaseWndProperty WindowID="0" WindowHeight="0" WindowWidth="0">
+		<BackGroundMap BGmap="Slot32.dds" />
+		<Container_Node Child_Cnt="49">
+			<Style CtrlType="268435456" Description="Interface chef grp" />
+			<BaseWndProperty WindowID="100" WindowLeft="-26" WindowTop="-7" WindowHeight="154" WindowWidth="50" Visible="1">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="548" NorUVTop="630" NorUVWidth="154" NorUVHeight="50" />
+				</BackGroundMap>
+			</BaseWndProperty>
+			<Style ParentNode="100" CtrlType="67108864" Description="barre de pv chef grp" />
+			<BaseWndProperty WindowID="5004" WindowLeft="7" WindowTop="24" WindowHeight="90" WindowWidth="5">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="693" NorUVTop="175" NorUVWidth="92" NorUVHeight="5" />
+				</BackGroundMap>
+				<ProgressNode>
+					<OffSetUV UVCnt="1">
+						<SOffset-0 x="0" y="6" />
+					</OffSetUV>
+				</ProgressNode>
+			</BaseWndProperty>
+			<Style ParentNode="100" CtrlType="67108864" Description="barre de mana chef grp" />
+			<BaseWndProperty WindowID="5006" WindowLeft="7" WindowTop="32" WindowHeight="90" WindowWidth="5">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="693" NorUVTop="175" NorUVWidth="92" NorUVHeight="5" />
+				</BackGroundMap>
+				<ProgressNode>
+					<OffSetUV UVCnt="1">
+						<SOffset-0 x="0" y="14" />
+					</OffSetUV>
+				</ProgressNode>
+			</BaseWndProperty>
+			<Style ParentNode="100" CtrlType="33554432" Description="nom chef grp" />
+			<BaseWndProperty WindowID="5001" WindowLeft="52" WindowTop="13" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style ParentNode="100" CtrlType="33554432" Description="lvl chef grp" />
+			<BaseWndProperty WindowID="5000" WindowLeft="115" WindowTop="12" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style ParentNode="100" CtrlType="33554432" Description="compteur PV chef grp" />
+			<BaseWndProperty WindowID="5003" WindowLeft="52" WindowTop="27" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style ParentNode="100" CtrlType="33554432" Description="" />
+			<BaseWndProperty WindowID="5005" WindowLeft="52" WindowTop="35" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="268435456" Description="Interface membre 2" />
+			<BaseWndProperty WindowID="200" WindowLeft="-26" WindowTop="73" WindowHeight="154" WindowWidth="51" Visible="1">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="736" NorUVTop="330" NorUVWidth="154" NorUVHeight="51" />
+				</BackGroundMap>
+			</BaseWndProperty>
+			<Style ParentNode="200" CtrlType="67108864" Description="barre de pv membre 2" />
+			<BaseWndProperty WindowID="5104" WindowLeft="7" WindowTop="104" WindowHeight="90" WindowWidth="5">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="693" NorUVTop="175" NorUVWidth="92" NorUVHeight="5" />
+				</BackGroundMap>
+				<ProgressNode>
+					<OffSetUV UVCnt="1">
+						<SOffset-0 x="0" y="6" />
+					</OffSetUV>
+				</ProgressNode>
+			</BaseWndProperty>
+			<Style ParentNode="200" CtrlType="67108864" Description="barre de mana membre 2" />
+			<BaseWndProperty WindowID="5106" WindowLeft="7" WindowTop="112" WindowHeight="90" WindowWidth="5">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="693" NorUVTop="175" NorUVWidth="92" NorUVHeight="5" />
+				</BackGroundMap>
+				<ProgressNode>
+					<OffSetUV UVCnt="1">
+						<SOffset-0 x="0" y="14" />
+					</OffSetUV>
+				</ProgressNode>
+			</BaseWndProperty>
+			<Style ParentNode="200" CtrlType="33554432" Description="nom membre 2" />
+			<BaseWndProperty WindowID="5101" WindowLeft="52" WindowTop="93" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style ParentNode="200" CtrlType="33554432" Description="lvl membre 2" />
+			<BaseWndProperty WindowID="5100" WindowLeft="115" WindowTop="92" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style ParentNode="200" CtrlType="33554432" Description="compteur PV membre 2" />
+			<BaseWndProperty WindowID="5103" WindowLeft="52" WindowTop="107" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style ParentNode="200" CtrlType="33554432" Description="" />
+			<BaseWndProperty WindowID="5105" WindowLeft="52" WindowTop="115" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="268435456" Description="Interface membre 3" />
+			<BaseWndProperty WindowID="300" WindowLeft="-26" WindowTop="153" WindowHeight="154" WindowWidth="51" Visible="1">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="736" NorUVTop="330" NorUVWidth="154" NorUVHeight="51" />
+				</BackGroundMap>
+			</BaseWndProperty>
+			<Style ParentNode="300" CtrlType="67108864" Description="barre de pv membre 3" />
+			<BaseWndProperty WindowID="5204" WindowLeft="7" WindowTop="184" WindowHeight="90" WindowWidth="5">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="693" NorUVTop="175" NorUVWidth="92" NorUVHeight="5" />
+				</BackGroundMap>
+				<ProgressNode>
+					<OffSetUV UVCnt="1">
+						<SOffset-0 x="0" y="6" />
+					</OffSetUV>
+				</ProgressNode>
+			</BaseWndProperty>
+			<Style ParentNode="300" CtrlType="67108864" Description="barre de mana membre 3" />
+			<BaseWndProperty WindowID="5206" WindowLeft="7" WindowTop="192" WindowHeight="90" WindowWidth="5">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="693" NorUVTop="175" NorUVWidth="92" NorUVHeight="5" />
+				</BackGroundMap>
+				<ProgressNode>
+					<OffSetUV UVCnt="1">
+						<SOffset-0 x="0" y="14" />
+					</OffSetUV>
+				</ProgressNode>
+			</BaseWndProperty>
+			<Style ParentNode="300" CtrlType="33554432" Description="nom membre 3" />
+			<BaseWndProperty WindowID="5201" WindowLeft="52" WindowTop="173" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style ParentNode="300" CtrlType="33554432" Description="lvl membre 3" />
+			<BaseWndProperty WindowID="5200" WindowLeft="115" WindowTop="172" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style ParentNode="300" CtrlType="33554432" Description="compteur PV membre 3" />
+			<BaseWndProperty WindowID="5203" WindowLeft="52" WindowTop="187" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style ParentNode="300" CtrlType="33554432" Description="" />
+			<BaseWndProperty WindowID="5205" WindowLeft="52" WindowTop="195" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="268435456" Description="Interface membre 4" />
+			<BaseWndProperty WindowID="400" WindowLeft="-26" WindowTop="233" WindowHeight="154" WindowWidth="51" Visible="1">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="736" NorUVTop="330" NorUVWidth="154" NorUVHeight="51" />
+				</BackGroundMap>
+			</BaseWndProperty>
+			<Style ParentNode="400" CtrlType="67108864" Description="barre de pv membre 4" />
+			<BaseWndProperty WindowID="5304" WindowLeft="7" WindowTop="264" WindowHeight="90" WindowWidth="5">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="693" NorUVTop="175" NorUVWidth="92" NorUVHeight="5" />
+				</BackGroundMap>
+				<ProgressNode>
+					<OffSetUV UVCnt="1">
+						<SOffset-0 x="0" y="6" />
+					</OffSetUV>
+				</ProgressNode>
+			</BaseWndProperty>
+			<Style ParentNode="400" CtrlType="67108864" Description="barre de mana membre 4" />
+			<BaseWndProperty WindowID="5306" WindowLeft="7" WindowTop="272" WindowHeight="90" WindowWidth="5">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="693" NorUVTop="175" NorUVWidth="92" NorUVHeight="5" />
+				</BackGroundMap>
+				<ProgressNode>
+					<OffSetUV UVCnt="1">
+						<SOffset-0 x="0" y="14" />
+					</OffSetUV>
+				</ProgressNode>
+			</BaseWndProperty>
+			<Style ParentNode="400" CtrlType="33554432" Description="nom membre 4" />
+			<BaseWndProperty WindowID="5301" WindowLeft="52" WindowTop="253" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style ParentNode="400" CtrlType="33554432" Description="lvl membre 4" />
+			<BaseWndProperty WindowID="5300" WindowLeft="115" WindowTop="252" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style ParentNode="400" CtrlType="33554432" Description="compteur PV membre 4" />
+			<BaseWndProperty WindowID="5303" WindowLeft="52" WindowTop="267" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style ParentNode="400" CtrlType="33554432" Description="" />
+			<BaseWndProperty WindowID="5305" WindowLeft="52" WindowTop="275" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style ParentNode="100" CtrlType="268435456" Description="logo classe chef grp" />
+			<BaseWndProperty WindowID="5002" WindowLeft="105" WindowTop="20" WindowHeight="16" WindowWidth="16" Visible="1">
+				<BackGroundMap BGmap="Slot32.dds" />
+			</BaseWndProperty>
+			<Style ParentNode="200" CtrlType="268435456" Description="logo classe membre 2" />
+			<BaseWndProperty WindowID="5102" WindowLeft="105" WindowTop="100" WindowHeight="16" WindowWidth="16" Visible="1">
+				<BackGroundMap BGmap="Slot32.dds" />
+			</BaseWndProperty>
+			<Style ParentNode="300" CtrlType="268435456" Description="logo classe membre 3" />
+			<BaseWndProperty WindowID="5202" WindowLeft="105" WindowTop="180" WindowHeight="16" WindowWidth="16" Visible="1">
+				<BackGroundMap BGmap="Slot32.dds" />
+			</BaseWndProperty>
+			<Style ParentNode="400" CtrlType="268435456" Description="logo classe membre 4" />
+			<BaseWndProperty WindowID="5302" WindowLeft="105" WindowTop="260" WindowHeight="16" WindowWidth="16" Visible="1">
+				<BackGroundMap BGmap="Slot32.dds" />
+			</BaseWndProperty>
+			<Style CtrlType="268435456" Description="Couronne" />
+			<BaseWndProperty WindowID="1000" WindowHeight="43" WindowWidth="12">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="-26" NorUVTop="163" NorUVWidth="43" NorUVHeight="12" />
+				</BackGroundMap>
+			</BaseWndProperty>
+			<Style CtrlType="268435456" />
+			<BaseWndProperty WindowID="9000" WindowLeft="133" WindowTop="5" WindowHeight="102" WindowWidth="34">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="687" NorUVTop="136" NorUVWidth="102" NorUVHeight="34" />
+				</BackGroundMap>
+			</BaseWndProperty>
+			<Style ParentNode="9000" CtrlType="33554432" />
+			<BaseWndProperty WindowID="9010" WindowLeft="184" WindowTop="17" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style ParentNode="9000" CtrlType="67108864" />
+			<BaseWndProperty WindowID="9050" WindowLeft="138" WindowTop="29" WindowHeight="90" WindowWidth="5">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="693" NorUVTop="175" NorUVWidth="92" NorUVHeight="5" />
+				</BackGroundMap>
+				<ProgressNode>
+					<OffSetUV UVCnt="1">
+						<SOffset-0 x="0" y="6" />
+					</OffSetUV>
+				</ProgressNode>
+			</BaseWndProperty>
+			<Style ParentNode="9000" CtrlType="33554432" />
+			<BaseWndProperty WindowID="9020" WindowLeft="184" WindowTop="31" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="268435456" />
+			<BaseWndProperty WindowID="9100" WindowLeft="133" WindowTop="85" WindowHeight="102" WindowWidth="34">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="687" NorUVTop="136" NorUVWidth="102" NorUVHeight="34" />
+				</BackGroundMap>
+			</BaseWndProperty>
+			<Style ParentNode="9100" CtrlType="33554432" />
+			<BaseWndProperty WindowID="9110" WindowLeft="184" WindowTop="97" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style ParentNode="9100" CtrlType="67108864" />
+			<BaseWndProperty WindowID="9150" WindowLeft="138" WindowTop="109" WindowHeight="90" WindowWidth="5">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="693" NorUVTop="175" NorUVWidth="92" NorUVHeight="5" />
+				</BackGroundMap>
+				<ProgressNode>
+					<OffSetUV UVCnt="1">
+						<SOffset-0 x="0" y="6" />
+					</OffSetUV>
+				</ProgressNode>
+			</BaseWndProperty>
+			<Style ParentNode="9100" CtrlType="33554432" />
+			<BaseWndProperty WindowID="9120" WindowLeft="184" WindowTop="111" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="268435456" />
+			<BaseWndProperty WindowID="9200" WindowLeft="133" WindowTop="165" WindowHeight="102" WindowWidth="34">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="687" NorUVTop="136" NorUVWidth="102" NorUVHeight="34" />
+				</BackGroundMap>
+			</BaseWndProperty>
+			<Style ParentNode="9200" CtrlType="33554432" />
+			<BaseWndProperty WindowID="9210" WindowLeft="184" WindowTop="177" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style ParentNode="9200" CtrlType="67108864" />
+			<BaseWndProperty WindowID="9250" WindowLeft="138" WindowTop="189" WindowHeight="90" WindowWidth="5">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="693" NorUVTop="175" NorUVWidth="92" NorUVHeight="5" />
+				</BackGroundMap>
+				<ProgressNode>
+					<OffSetUV UVCnt="1">
+						<SOffset-0 x="0" y="6" />
+					</OffSetUV>
+				</ProgressNode>
+			</BaseWndProperty>
+			<Style ParentNode="9200" CtrlType="33554432" />
+			<BaseWndProperty WindowID="9220" WindowLeft="184" WindowTop="191" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="268435456" />
+			<BaseWndProperty WindowID="9300" WindowLeft="133" WindowTop="245" WindowHeight="102" WindowWidth="34">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="687" NorUVTop="136" NorUVWidth="102" NorUVHeight="34" />
+				</BackGroundMap>
+			</BaseWndProperty>
+			<Style ParentNode="9300" CtrlType="33554432" />
+			<BaseWndProperty WindowID="9310" WindowLeft="184" WindowTop="257" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style ParentNode="9300" CtrlType="67108864" />
+			<BaseWndProperty WindowID="9350" WindowLeft="138" WindowTop="269" WindowHeight="90" WindowWidth="5">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="693" NorUVTop="175" NorUVWidth="92" NorUVHeight="5" />
+				</BackGroundMap>
+				<ProgressNode>
+					<OffSetUV UVCnt="1">
+						<SOffset-0 x="0" y="6" />
+					</OffSetUV>
+				</ProgressNode>
+			</BaseWndProperty>
+			<Style ParentNode="9300" CtrlType="33554432" />
+			<BaseWndProperty WindowID="9320" WindowLeft="184" WindowTop="271" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+		</Container_Node>
+	</BaseWndProperty>
+</Root_Node>

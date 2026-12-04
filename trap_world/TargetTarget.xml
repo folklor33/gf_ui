@@ -1,0 +1,61 @@
+<?xml version="1.0" ?>
+<Root_Node UI_File_Name="TargetTarget.xml">
+	<Style Style="65536" />
+	<BaseWndProperty WindowID="1" WindowLeft="-100" WindowHeight="0" WindowWidth="0">
+		<BackGroundMap BGmap="Slot32.dds" />
+		<Container_Node Child_Cnt="8">
+			<Style CtrlType="268435456" />
+			<BaseWndProperty WindowID="1000" WindowHeight="128" WindowWidth="44">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="762" NorUVTop="337" NorUVWidth="128" NorUVHeight="44" />
+				</BackGroundMap>
+			</BaseWndProperty>
+			<Style CtrlType="268435456" />
+			<BaseWndProperty WindowID="4010" WindowLeft="104" WindowTop="20" WindowHeight="23" WindowWidth="23" Visible="1">
+				<BackGroundMap BGmap="Slot32.dds" />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" />
+			<BaseWndProperty WindowID="2020" WindowLeft="101" WindowTop="38" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="2" MultiLine="0" />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" />
+			<BaseWndProperty WindowID="2000" WindowLeft="2" WindowTop="38" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="0" MultiLine="0" />
+			</BaseWndProperty>
+			<Style CtrlType="67108864" />
+			<BaseWndProperty WindowID="3000" WindowLeft="1" WindowTop="0" WindowHeight="126" WindowWidth="19">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="244" NorUVTop="287" NorUVWidth="126" NorUVHeight="25" />
+				</BackGroundMap>
+				<ProgressNode>
+					<OffSetUV UVCnt="1">
+						<SOffset-0 x="0" y="26" />
+					</OffSetUV>
+				</ProgressNode>
+			</BaseWndProperty>
+			<Style CtrlType="67108864" />
+			<BaseWndProperty WindowID="3010" WindowLeft="1" WindowTop="20" WindowHeight="102" WindowWidth="11">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="244" NorUVTop="287" NorUVWidth="126" NorUVHeight="5" />
+				</BackGroundMap>
+				<ProgressNode>
+					<OffSetUV UVCnt="1">
+						<SOffset-0 x="0" y="52" />
+					</OffSetUV>
+				</ProgressNode>
+			</BaseWndProperty>
+			<Style CtrlType="33554432" />
+			<BaseWndProperty WindowID="3100" WindowLeft="2" WindowTop="14" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="0" MultiLine="0" />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" />
+			<BaseWndProperty WindowID="3200" WindowLeft="2" WindowTop="26" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="0" MultiLine="0" />
+			</BaseWndProperty>
+		</Container_Node>
+	</BaseWndProperty>
+</Root_Node>

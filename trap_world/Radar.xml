@@ -1,0 +1,184 @@
+<?xml version="1.0" ?>
+<Root_Node UI_File_Name="Radar.xml">
+	<Style Style="65536" Description="Taille de la fenetre" />
+	<BaseWndProperty WindowID="1" WindowHeight="141" WindowWidth="167">
+		<BackGroundMap BGmap="Slot32.dds" />
+		<Container_Node Child_Cnt="21">
+			<Style CtrlType="268435456" Description="Taille de la carte" />
+			<BaseWndProperty WindowID="1000" WindowLeft="29" WindowTop="55" WindowHeight="105" WindowWidth="105">
+				<BackGroundMap BGmap="Slot32.dds" />
+			</BaseWndProperty>
+			<Style CtrlType="268435456" Description="Cadre de la carte" />
+			<BaseWndProperty WindowID="1100" WindowHeight="141" WindowWidth="167" Visible="1">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="0" NorUVTop="847" NorUVWidth="141" NorUVHeight="167" />
+				</BackGroundMap>
+			</BaseWndProperty>
+			<Style CtrlType="262144" Description="Icone de la carte" />
+			<BaseWndProperty WindowID="2000" WindowLeft="5" WindowTop="15" WindowHeight="16" WindowWidth="16">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="278" NorUVTop="938" NorUVWidth="16" NorUVHeight="16" />
+				</BackGroundMap>
+				<ButtonNode BtnState="0">
+					<FocusUV FocusUVLeft="278" FocusUVTop="955" FocusUVWidth="16" FocusUVHeight="16" />
+					<DownUV DownUVLeft="278" DownUVTop="972" DownUVWidth="16" DownUVHeight="16" />
+					<DisableUV DisableUVLeft="278" DisableUVTop="989" DisableUVWidth="16" DisableUVHeight="16" />
+				</ButtonNode>
+			</BaseWndProperty>
+			<Style CtrlType="262144" Description="Icone - du zoom" />
+			<BaseWndProperty WindowID="2001" WindowLeft="24" WindowTop="33" WindowHeight="16" WindowWidth="16">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="261" NorUVTop="938" NorUVWidth="16" NorUVHeight="16" />
+				</BackGroundMap>
+				<ButtonNode BtnState="0">
+					<FocusUV FocusUVLeft="261" FocusUVTop="955" FocusUVWidth="16" FocusUVHeight="16" />
+					<DownUV DownUVLeft="261" DownUVTop="972" DownUVWidth="16" DownUVHeight="16" />
+				</ButtonNode>
+			</BaseWndProperty>
+			<Style CtrlType="262144" Description="Icone + du zoom" />
+			<BaseWndProperty WindowID="2002" WindowLeft="24" WindowTop="33" WindowHeight="16" WindowWidth="16">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="244" NorUVTop="938" NorUVWidth="16" NorUVHeight="16" />
+				</BackGroundMap>
+				<ButtonNode BtnState="0">
+					<FocusUV FocusUVLeft="244" FocusUVTop="955" FocusUVWidth="16" FocusUVHeight="16" />
+					<DownUV DownUVLeft="244" DownUVTop="972" DownUVWidth="16" DownUVHeight="16" />
+				</ButtonNode>
+			</BaseWndProperty>
+			<Style CtrlType="131072" Description="Icone du courrier" />
+			<BaseWndProperty WindowID="2003" WindowLeft="5" WindowTop="91" WindowHeight="16" WindowWidth="16">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="210" NorUVTop="938" NorUVWidth="16" NorUVHeight="16" />
+				</BackGroundMap>
+				<ButtonNode BtnState="0">
+					<FocusUV FocusUVLeft="210" FocusUVTop="955" FocusUVWidth="16" FocusUVHeight="16" />
+					<DownUV DownUVLeft="210" DownUVTop="972" DownUVWidth="16" DownUVHeight="16" />
+					<DisableUV DisableUVLeft="210" DisableUVTop="989" DisableUVWidth="16" DisableUVHeight="16" />
+				</ButtonNode>
+			</BaseWndProperty>
+			<Style CtrlType="262144" Description="Position QDJ" />
+			<BaseWndProperty WindowID="2004" WindowLeft="5" WindowTop="110" WindowHeight="16" WindowWidth="16">
+				<BackGroundMap BGmap="Slot32.dds" />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" Description="Coordonnees" />
+			<BaseWndProperty WindowID="3010" WindowLeft="135" WindowTop="41" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="2" />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" Description="Nom de la carte" />
+			<BaseWndProperty WindowID="3000" WindowLeft="70" WindowTop="23" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="65535" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="262144" Description="Icone des parametres" />
+			<BaseWndProperty WindowID="5000" WindowLeft="122" WindowTop="13" WindowHeight="16" WindowWidth="16">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="227" NorUVTop="938" NorUVWidth="16" NorUVHeight="16" />
+				</BackGroundMap>
+				<ButtonNode BtnState="0">
+					<FocusUV FocusUVLeft="227" FocusUVTop="955" FocusUVWidth="16" FocusUVHeight="16" />
+					<DownUV DownUVLeft="227" DownUVTop="972" DownUVWidth="16" DownUVHeight="16" />
+					<DisableUV DisableUVLeft="227" DisableUVTop="989" DisableUVWidth="16" DisableUVHeight="16" />
+				</ButtonNode>
+			</BaseWndProperty>
+			<Style CtrlType="268435456" Description="" />
+			<BaseWndProperty WindowID="5002" WindowHeight="0" WindowWidth="0">
+				<BackGroundMap BGmap="Slot32.dds" />
+			</BaseWndProperty>
+			<Style CtrlType="262144" Description="Icone des QDJ" />
+			<BaseWndProperty WindowID="2005" WindowHeight="0" WindowWidth="0">
+				<BackGroundMap BGmap="uiobj09.dds">
+					<NorUV NorUVLeft="1916" NorUVTop="252" NorUVWidth="16" NorUVHeight="16" />
+				</BackGroundMap>
+				<ButtonNode BtnState="0">
+					<FocusUV FocusUVLeft="1916" FocusUVTop="269" FocusUVWidth="16" FocusUVHeight="16" />
+					<DownUV DownUVLeft="1916" DownUVTop="286" DownUVWidth="16" DownUVHeight="16" />
+					<DisableUV DisableUVLeft="1916" DisableUVTop="303" DisableUVWidth="16" DisableUVHeight="16" />
+				</ButtonNode>
+			</BaseWndProperty>
+			<Style CtrlType="262144" Description="Icone PvP" />
+			<BaseWndProperty WindowID="4030" WindowLeft="5" WindowTop="34" WindowHeight="16" WindowWidth="16">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="312" NorUVTop="938" NorUVWidth="16" NorUVHeight="16" />
+				</BackGroundMap>
+				<ButtonNode BtnState="0">
+					<FocusUV FocusUVLeft="312" FocusUVTop="955" FocusUVWidth="16" FocusUVHeight="16" />
+					<DownUV DownUVLeft="312" DownUVTop="972" DownUVWidth="16" DownUVHeight="16" />
+				</ButtonNode>
+			</BaseWndProperty>
+			<Style CtrlType="268435456" Description="" />
+			<BaseWndProperty WindowID="5003" WindowHeight="0" WindowWidth="0">
+				<BackGroundMap BGmap="Slot32.dds" />
+			</BaseWndProperty>
+			<Style CtrlType="262144" Description="Icone GT" />
+			<BaseWndProperty WindowID="4040" WindowLeft="5" WindowTop="53" WindowHeight="16" WindowWidth="16">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="295" NorUVTop="938" NorUVWidth="16" NorUVHeight="16" />
+				</BackGroundMap>
+				<ButtonNode BtnState="0">
+					<FocusUV FocusUVLeft="295" FocusUVTop="955" FocusUVWidth="16" FocusUVHeight="16" />
+					<DownUV DownUVLeft="295" DownUVTop="972" DownUVWidth="16" DownUVHeight="16" />
+				</ButtonNode>
+			</BaseWndProperty>
+			<Style CtrlType="268435456" Description="" />
+			<BaseWndProperty WindowID="5004" WindowHeight="0" WindowWidth="0">
+				<BackGroundMap BGmap="Slot32.dds" />
+			</BaseWndProperty>
+			<Style CtrlType="262144" Description="Icone defi chrono" />
+			<BaseWndProperty WindowID="4050" WindowLeft="5" WindowTop="72" WindowHeight="16" WindowWidth="16">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="142" NorUVTop="938" NorUVWidth="16" NorUVHeight="16" />
+				</BackGroundMap>
+				<ButtonNode BtnState="0">
+					<FocusUV FocusUVLeft="142" FocusUVTop="955" FocusUVWidth="16" FocusUVHeight="16" />
+					<DownUV DownUVLeft="142" DownUVTop="972" DownUVWidth="16" DownUVHeight="16" />
+					<DisableUV DisableUVLeft="142" DisableUVTop="989" DisableUVWidth="16" DisableUVHeight="16" />
+				</ButtonNode>
+			</BaseWndProperty>
+			<Style CtrlType="262144" Description="Icone TDB" />
+			<BaseWndProperty WindowID="4060" WindowLeft="5" WindowTop="129" WindowHeight="16" WindowWidth="16">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="176" NorUVTop="938" NorUVWidth="16" NorUVHeight="16" />
+				</BackGroundMap>
+				<ButtonNode BtnState="0">
+					<FocusUV FocusUVLeft="176" FocusUVTop="955" FocusUVWidth="16" FocusUVHeight="16" />
+					<DownUV DownUVLeft="176" DownUVTop="972" DownUVWidth="16" DownUVHeight="16" />
+					<DisableUV DisableUVLeft="176" DisableUVTop="989" DisableUVWidth="16" DisableUVHeight="16" />
+				</ButtonNode>
+			</BaseWndProperty>
+			<Style CtrlType="262144" Description="Icone Sanctuaire" />
+			<BaseWndProperty WindowID="4070" WindowLeft="5" WindowTop="148" WindowHeight="16" WindowWidth="16">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="193" NorUVTop="938" NorUVWidth="16" NorUVHeight="16" />
+				</BackGroundMap>
+				<ButtonNode BtnState="0">
+					<FocusUV FocusUVLeft="193" FocusUVTop="955" FocusUVWidth="16" FocusUVHeight="16" />
+					<DownUV DownUVLeft="193" DownUVTop="972" DownUVWidth="16" DownUVHeight="16" />
+					<DisableUV DisableUVLeft="193" DisableUVTop="989" DisableUVWidth="16" DisableUVHeight="16" />
+				</ButtonNode>
+			</BaseWndProperty>
+			<Style CtrlType="262144" Description="Icone Joueurs caches" />
+			<BaseWndProperty WindowID="4080" WindowLeft="40" WindowTop="33" WindowHeight="16" WindowWidth="16">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="529" NorUVTop="229" NorUVWidth="16" NorUVHeight="16" />
+				</BackGroundMap>
+				<ButtonNode BtnState="0">
+					<FocusUV FocusUVLeft="546" FocusUVTop="229" FocusUVWidth="16" FocusUVHeight="16" />
+					<DownUV DownUVLeft="563" DownUVTop="229" DownUVWidth="16" DownUVHeight="16" />
+					<DisableUV DisableUVLeft="580" DisableUVTop="229" DisableUVWidth="16" DisableUVHeight="16" />
+				</ButtonNode>
+			</BaseWndProperty>
+			<Style CtrlType="262144" Description="icone joueurs affiches" />
+			<BaseWndProperty WindowID="4090" WindowLeft="40" WindowTop="33" WindowHeight="16" WindowWidth="16">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="529" NorUVTop="212" NorUVWidth="16" NorUVHeight="16" />
+				</BackGroundMap>
+				<ButtonNode BtnState="0">
+					<FocusUV FocusUVLeft="546" FocusUVTop="212" FocusUVWidth="16" FocusUVHeight="16" />
+					<DownUV DownUVLeft="563" DownUVTop="212" DownUVWidth="16" DownUVHeight="16" />
+					<DisableUV DisableUVLeft="580" DisableUVTop="212" DisableUVWidth="16" DisableUVHeight="16" />
+				</ButtonNode>
+			</BaseWndProperty>
+		</Container_Node>
+	</BaseWndProperty>
+</Root_Node>
