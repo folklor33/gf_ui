@@ -1,0 +1,392 @@
+<?xml version="1.0" ?>
+<Root_Node UI_File_Name="FamilyTreeWnd.xml">
+	<Style Style="65536" Description="Yggdrasil" />
+	<BaseWndProperty WindowID="1" WindowHeight="676" WindowWidth="416">
+		<BackGroundMap BGmap="uiobj05.dds">
+			<NorUV NorUVLeft="677" NorUVTop="417" NorUVWidth="676" NorUVHeight="416" />
+		</BackGroundMap>
+		<Container_Node Child_Cnt="58">
+			<Style CtrlType="33554432" Description="Titre" />
+			<BaseWndProperty WindowID="2100" WindowLeft="317" WindowTop="11" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="65535" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="131072" Description="Onglet Guilde" />
+			<BaseWndProperty WindowID="101" WindowLeft="25" WindowTop="28" WindowHeight="56" WindowWidth="18">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="601" NorUVTop="98" NorUVWidth="56" NorUVHeight="18" />
+				</BackGroundMap>
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<ButtonNode BtnState="0">
+					<DownUV DownUVLeft="601" DownUVTop="98" DownUVWidth="56" DownUVHeight="18" />
+				</ButtonNode>
+			</BaseWndProperty>
+			<Style CtrlType="131072" Description="Onglet Social" />
+			<BaseWndProperty WindowID="102" WindowLeft="80" WindowTop="28" WindowHeight="56" WindowWidth="18">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="601" NorUVTop="98" NorUVWidth="56" NorUVHeight="18" />
+				</BackGroundMap>
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<ButtonNode BtnState="0">
+					<DownUV DownUVLeft="601" DownUVTop="98" DownUVWidth="56" DownUVHeight="18" />
+				</ButtonNode>
+			</BaseWndProperty>
+			<Style CtrlType="131072" Description="Onglet Exploit" />
+			<BaseWndProperty WindowID="103" WindowLeft="135" WindowTop="28" WindowHeight="56" WindowWidth="18">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="601" NorUVTop="98" NorUVWidth="56" NorUVHeight="18" />
+				</BackGroundMap>
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<ButtonNode BtnState="0">
+					<DownUV DownUVLeft="601" DownUVTop="98" DownUVWidth="56" DownUVHeight="18" />
+				</ButtonNode>
+			</BaseWndProperty>
+			<Style CtrlType="131072" Description="Onglet Yggrasil" />
+			<BaseWndProperty WindowID="104" WindowLeft="190" WindowTop="28" WindowHeight="56" WindowWidth="18">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="601" NorUVTop="79" NorUVWidth="56" NorUVHeight="18" />
+				</BackGroundMap>
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<ButtonNode BtnState="0">
+					<DownUV DownUVLeft="601" DownUVTop="79" DownUVWidth="56" DownUVHeight="18" />
+				</ButtonNode>
+			</BaseWndProperty>
+			<Style CtrlType="262144" Description="Bouton Voir Ferme" />
+			<BaseWndProperty WindowID="1001" WindowLeft="324" WindowTop="386" WindowHeight="64" WindowWidth="18">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="536" NorUVTop="79" NorUVWidth="64" NorUVHeight="18" />
+				</BackGroundMap>
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<ButtonNode BtnState="0">
+					<FocusUV FocusUVLeft="536" FocusUVTop="98" FocusUVWidth="64" FocusUVHeight="18" />
+					<DownUV DownUVLeft="536" DownUVTop="117" DownUVWidth="64" DownUVHeight="18" />
+					<DisableUV DisableUVLeft="536" DisableUVTop="136" DisableUVWidth="64" DisableUVHeight="18" />
+				</ButtonNode>
+			</BaseWndProperty>
+			<Style CtrlType="262144" Description="Bouton Taxe" />
+			<BaseWndProperty WindowID="1002" WindowLeft="393" WindowTop="386" WindowHeight="64" WindowWidth="18">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="536" NorUVTop="79" NorUVWidth="64" NorUVHeight="18" />
+				</BackGroundMap>
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<ButtonNode BtnState="0">
+					<FocusUV FocusUVLeft="536" FocusUVTop="98" FocusUVWidth="64" FocusUVHeight="18" />
+					<DownUV DownUVLeft="536" DownUVTop="117" DownUVWidth="64" DownUVHeight="18" />
+					<DisableUV DisableUVLeft="536" DisableUVTop="136" DisableUVWidth="64" DisableUVHeight="18" />
+				</ButtonNode>
+			</BaseWndProperty>
+			<Style CtrlType="262144" Description="Bouton Don" />
+			<BaseWndProperty WindowID="1003" WindowLeft="462" WindowTop="386" WindowHeight="64" WindowWidth="18">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="536" NorUVTop="79" NorUVWidth="64" NorUVHeight="18" />
+				</BackGroundMap>
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<ButtonNode BtnState="0">
+					<FocusUV FocusUVLeft="536" FocusUVTop="98" FocusUVWidth="64" FocusUVHeight="18" />
+					<DownUV DownUVLeft="536" DownUVTop="117" DownUVWidth="64" DownUVHeight="18" />
+					<DisableUV DisableUVLeft="536" DisableUVTop="136" DisableUVWidth="64" DisableUVHeight="18" />
+				</ButtonNode>
+			</BaseWndProperty>
+			<Style CtrlType="262144" Description="Bouton Editer" />
+			<BaseWndProperty WindowID="1004" WindowLeft="531" WindowTop="386" WindowHeight="64" WindowWidth="18">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="536" NorUVTop="79" NorUVWidth="64" NorUVHeight="18" />
+				</BackGroundMap>
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<ButtonNode BtnState="0">
+					<FocusUV FocusUVLeft="536" FocusUVTop="98" FocusUVWidth="64" FocusUVHeight="18" />
+					<DownUV DownUVLeft="536" DownUVTop="117" DownUVWidth="64" DownUVHeight="18" />
+					<DisableUV DisableUVLeft="536" DisableUVTop="136" DisableUVWidth="64" DisableUVHeight="18" />
+				</ButtonNode>
+			</BaseWndProperty>
+			<Style CtrlType="262144" Description="Bouton Recruter" />
+			<BaseWndProperty WindowID="1005" WindowLeft="600" WindowTop="386" WindowHeight="64" WindowWidth="18">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="536" NorUVTop="79" NorUVWidth="64" NorUVHeight="18" />
+				</BackGroundMap>
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<ButtonNode BtnState="0">
+					<FocusUV FocusUVLeft="536" FocusUVTop="98" FocusUVWidth="64" FocusUVHeight="18" />
+					<DownUV DownUVLeft="536" DownUVTop="117" DownUVWidth="64" DownUVHeight="18" />
+					<DisableUV DisableUVLeft="536" DisableUVTop="136" DisableUVWidth="64" DisableUVHeight="18" />
+				</ButtonNode>
+			</BaseWndProperty>
+			<Style CtrlType="262144" Description="Bouton Activer" />
+			<BaseWndProperty WindowID="1006" WindowLeft="27" WindowTop="386" WindowHeight="64" WindowWidth="18">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="536" NorUVTop="79" NorUVWidth="64" NorUVHeight="18" />
+				</BackGroundMap>
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<ButtonNode BtnState="0">
+					<FocusUV FocusUVLeft="536" FocusUVTop="98" FocusUVWidth="64" FocusUVHeight="18" />
+					<DownUV DownUVLeft="536" DownUVTop="117" DownUVWidth="64" DownUVHeight="18" />
+					<DisableUV DisableUVLeft="536" DisableUVTop="136" DisableUVWidth="64" DisableUVHeight="18" />
+				</ButtonNode>
+			</BaseWndProperty>
+			<Style CtrlType="262144" Description="Bouton Entrer" />
+			<BaseWndProperty WindowID="1007" WindowLeft="105" WindowTop="386" WindowHeight="64" WindowWidth="18">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="536" NorUVTop="79" NorUVWidth="64" NorUVHeight="18" />
+				</BackGroundMap>
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<ButtonNode BtnState="0">
+					<FocusUV FocusUVLeft="536" FocusUVTop="98" FocusUVWidth="64" FocusUVHeight="18" />
+					<DownUV DownUVLeft="536" DownUVTop="117" DownUVWidth="64" DownUVHeight="18" />
+					<DisableUV DisableUVLeft="536" DisableUVTop="136" DisableUVWidth="64" DisableUVHeight="18" />
+				</ButtonNode>
+			</BaseWndProperty>
+			<Style CtrlType="262144" Description="Bouton Defier" />
+			<BaseWndProperty WindowID="1008" WindowLeft="183" WindowTop="386" WindowHeight="64" WindowWidth="18">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="536" NorUVTop="79" NorUVWidth="64" NorUVHeight="18" />
+				</BackGroundMap>
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<ButtonNode BtnState="0">
+					<FocusUV FocusUVLeft="536" FocusUVTop="98" FocusUVWidth="64" FocusUVHeight="18" />
+					<DownUV DownUVLeft="536" DownUVTop="117" DownUVWidth="64" DownUVHeight="18" />
+					<DisableUV DisableUVLeft="536" DisableUVTop="136" DisableUVWidth="64" DisableUVHeight="18" />
+				</ButtonNode>
+			</BaseWndProperty>
+			<Style CtrlType="262144" Description="Icone Aide" />
+			<BaseWndProperty WindowID="1009" WindowLeft="634" WindowTop="3" WindowHeight="16" WindowWidth="16">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="999" NorUVTop="71" NorUVWidth="16" NorUVHeight="16" />
+				</BackGroundMap>
+				<ButtonNode BtnState="0">
+					<FocusUV FocusUVLeft="999" FocusUVTop="88" FocusUVWidth="16" FocusUVHeight="16" />
+					<DownUV DownUVLeft="999" DownUVTop="105" DownUVWidth="16" DownUVHeight="16" />
+					<DisableUV DisableUVLeft="999" DisableUVTop="122" DisableUVWidth="16" DisableUVHeight="16" />
+				</ButtonNode>
+			</BaseWndProperty>
+			<Style CtrlType="262144" Description="Croix Fermer" />
+			<BaseWndProperty WindowID="1010" WindowLeft="655" WindowTop="5" WindowHeight="13" WindowWidth="12">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="618" NorUVTop="64" NorUVWidth="13" NorUVHeight="12" />
+				</BackGroundMap>
+				<ButtonNode BtnState="0">
+					<FocusUV FocusUVLeft="632" FocusUVTop="64" FocusUVWidth="13" FocusUVHeight="12" />
+					<DownUV DownUVLeft="646" DownUVTop="64" DownUVWidth="13" DownUVHeight="12" />
+				</ButtonNode>
+			</BaseWndProperty>
+			<Style CtrlType="262144" Description="Gelapin switch yggdrasil" />
+			<BaseWndProperty WindowID="1011" WindowLeft="601" WindowTop="306" WindowHeight="32" WindowWidth="32">
+				<BackGroundMap BGmap="Slot32.dds">
+					<NorUV NorUVWidth="32" NorUVHeight="32" />
+				</BackGroundMap>
+				<ButtonNode BtnState="0">
+					<FocusUV FocusUVWidth="32" FocusUVHeight="32" />
+					<DownUV DownUVWidth="32" DownUVHeight="32" />
+					<DisableUV DisableUVWidth="32" DisableUVHeight="32" />
+				</ButtonNode>
+			</BaseWndProperty>
+			<Style CtrlType="268435456" Description="Image Boss" />
+			<BaseWndProperty WindowID="2000" WindowLeft="13" WindowTop="53" WindowHeight="248" WindowWidth="310">
+				<BackGroundMap BGmap="Slot32.dds" />
+			</BaseWndProperty>
+			<Style CtrlType="67108864" Description="Barre denergie" />
+			<BaseWndProperty WindowID="2200" WindowLeft="114" WindowTop="369" WindowHeight="141" WindowWidth="5">
+				<BackGroundMap BGmap="uiobj05.dds">
+					<NorUV NorUVLeft="677" NorUVTop="300" NorUVWidth="141" NorUVHeight="5" />
+				</BackGroundMap>
+				<ProgressNode>
+					<OffSetUV UVCnt="1">
+						<SOffset-0 x="0" y="25" />
+					</OffSetUV>
+				</ProgressNode>
+			</BaseWndProperty>
+			<Style CtrlType="33554432" Description="Nom Yggdrasil" />
+			<BaseWndProperty WindowID="2101" WindowLeft="137" WindowTop="73" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="65535" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" Description="" />
+			<BaseWndProperty WindowID="2102" WindowLeft="137" WindowTop="93" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" Description="Defi termine" />
+			<BaseWndProperty WindowID="2103" WindowLeft="18" WindowTop="333" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="65535" FontStyle="1" />
+				<TextNode TextAlign="0" />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" Description="Energie de guilde" />
+			<BaseWndProperty WindowID="2104" WindowLeft="63" WindowTop="371" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" Description="Compteur energie" />
+			<BaseWndProperty WindowID="2105" WindowLeft="185" WindowTop="371" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="268435456" Description="Bonus Yggdrasil" />
+			<BaseWndProperty WindowID="2300" WindowLeft="224" WindowTop="331" WindowHeight="32" WindowWidth="32" Visible="1">
+				<BackGroundMap BGmap="Slot32.dds" />
+			</BaseWndProperty>
+			<Style CtrlType="67108864" Description="Barre dexp" />
+			<BaseWndProperty WindowID="3100" WindowLeft="367" WindowTop="369" WindowHeight="290" WindowWidth="5">
+				<BackGroundMap BGmap="uiobj05.dds">
+					<NorUV NorUVLeft="677" NorUVTop="300" NorUVWidth="290" NorUVHeight="5" />
+				</BackGroundMap>
+				<ProgressNode>
+					<OffSetUV UVCnt="1">
+						<SOffset-0 x="0" y="12" />
+					</OffSetUV>
+				</ProgressNode>
+			</BaseWndProperty>
+			<Style CtrlType="33554432" Description="Royaume dYggrasil" />
+			<BaseWndProperty WindowID="3001" WindowLeft="465" WindowTop="66" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="65535" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" Description="" />
+			<BaseWndProperty WindowID="3002" WindowLeft="316" WindowTop="371" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" Description="Niveau Yggdrasil" />
+			<BaseWndProperty WindowID="3003" WindowLeft="366" WindowTop="368" WindowHeight="292" WindowWidth="7">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" Description="Icone Yggdrasil 1" />
+			<BaseWndProperty WindowID="4001" WindowLeft="358" WindowTop="306" WindowHeight="32" WindowWidth="32" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" Description="Icone Yggdrasil 2" />
+			<BaseWndProperty WindowID="4002" WindowLeft="448" WindowTop="306" WindowHeight="32" WindowWidth="32" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" Description="Icone Yggdrasil 3" />
+			<BaseWndProperty WindowID="4003" WindowLeft="538" WindowTop="306" WindowHeight="32" WindowWidth="32" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" Description="Icone Yggdrasil 4" />
+			<BaseWndProperty WindowID="4004" WindowLeft="490" WindowTop="250" WindowHeight="32" WindowWidth="32" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" Description="Icone Yggdrasil 5" />
+			<BaseWndProperty WindowID="4005" WindowLeft="406" WindowTop="250" WindowHeight="32" WindowWidth="32" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" Description="Icone Yggdrasil 6" />
+			<BaseWndProperty WindowID="4006" WindowLeft="406" WindowTop="194" WindowHeight="32" WindowWidth="32" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" Description="Icone Yggdrasil 7" />
+			<BaseWndProperty WindowID="4007" WindowLeft="490" WindowTop="194" WindowHeight="32" WindowWidth="32" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" Description="Icone Yggdrasil 8" />
+			<BaseWndProperty WindowID="4008" WindowLeft="538" WindowTop="138" WindowHeight="32" WindowWidth="32" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" Description="Icone Yggdrasil 9" />
+			<BaseWndProperty WindowID="4009" WindowLeft="448" WindowTop="138" WindowHeight="32" WindowWidth="32" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" Description="Icone Yggdrasil 10" />
+			<BaseWndProperty WindowID="4010" WindowLeft="358" WindowTop="138" WindowHeight="32" WindowWidth="32" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" Description="Icone Yggdrasil 11" />
+			<BaseWndProperty WindowID="4011" WindowLeft="406" WindowTop="82" WindowHeight="32" WindowWidth="32" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" Description="Icone Yggdrasil 12" />
+			<BaseWndProperty WindowID="4012" WindowLeft="490" WindowTop="82" WindowHeight="32" WindowWidth="32" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="268435456" Description="" />
+			<BaseWndProperty WindowID="5101" WindowLeft="271" WindowTop="304" WindowHeight="86" WindowWidth="36">
+				<BackGroundMap BGmap="uiobj05.dds">
+					<NorUV NorUVLeft="850" NorUVTop="673" NorUVWidth="86" NorUVHeight="36" />
+				</BackGroundMap>
+			</BaseWndProperty>
+			<Style CtrlType="536870912" Description="" />
+			<BaseWndProperty WindowID="4101" WindowLeft="273" WindowTop="306" WindowHeight="32" WindowWidth="32" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="268435456" Description="" />
+			<BaseWndProperty WindowID="5102" WindowLeft="523" WindowTop="80" WindowHeight="86" WindowWidth="36">
+				<BackGroundMap BGmap="uiobj05.dds">
+					<NorUV NorUVLeft="850" NorUVTop="710" NorUVWidth="86" NorUVHeight="36" />
+				</BackGroundMap>
+			</BaseWndProperty>
+			<Style CtrlType="536870912" Description="" />
+			<BaseWndProperty WindowID="4102" WindowLeft="575" WindowTop="82" WindowHeight="32" WindowWidth="32" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" Description="Lv.1" />
+			<BaseWndProperty WindowID="6001" WindowLeft="374" WindowTop="330" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" Description="Lv.2" />
+			<BaseWndProperty WindowID="6002" WindowLeft="464" WindowTop="330" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" Description="Lv.3" />
+			<BaseWndProperty WindowID="6003" WindowLeft="554" WindowTop="330" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" Description="Lv.4" />
+			<BaseWndProperty WindowID="6004" WindowLeft="506" WindowTop="274" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" Description="Lv.5" />
+			<BaseWndProperty WindowID="6005" WindowLeft="422" WindowTop="274" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" Description="Lv.6" />
+			<BaseWndProperty WindowID="6006" WindowLeft="422" WindowTop="218" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" Description="Lv.7" />
+			<BaseWndProperty WindowID="6007" WindowLeft="506" WindowTop="218" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" Description="Lv.8" />
+			<BaseWndProperty WindowID="6008" WindowLeft="554" WindowTop="162" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" Description="Lv.9" />
+			<BaseWndProperty WindowID="6009" WindowLeft="464" WindowTop="162" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" Description="Lv.10" />
+			<BaseWndProperty WindowID="6010" WindowLeft="374" WindowTop="162" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" Description="Lv.11" />
+			<BaseWndProperty WindowID="6011" WindowLeft="422" WindowTop="106" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" Description="Lv.12" />
+			<BaseWndProperty WindowID="6012" WindowLeft="506" WindowTop="106" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" Description="" />
+			<BaseWndProperty WindowID="6101" WindowLeft="289" WindowTop="330" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" Description="" />
+			<BaseWndProperty WindowID="6102" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="0" FontStyle="0" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+		</Container_Node>
+	</BaseWndProperty>
+</Root_Node>

@@ -1,0 +1,158 @@
+<?xml version="1.0" ?>
+<Root_Node UI_File_Name="Target.xml">
+	<Style Style="65536" Description="Taille du cadre Target" />
+	<BaseWndProperty WindowID="1" WindowHeight="201" WindowWidth="79">
+		<BackGroundMap BGmap="Slot32.dds" />
+		<Container_Node Child_Cnt="30">
+			<Style CtrlType="268435456" Description="Interface description cible" />
+			<BaseWndProperty WindowID="2" WindowLeft="16" WindowHeight="201" WindowWidth="79" Visible="1">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="612" NorUVTop="203" NorUVWidth="201" NorUVHeight="79" />
+				</BackGroundMap>
+			</BaseWndProperty>
+			<Style CtrlType="268435456" Description="Ancienne Interface de ciblage" />
+			<BaseWndProperty WindowID="1000" WindowHeight="0" WindowWidth="0">
+				<BackGroundMap BGmap="Slot32.dds" />
+			</BaseWndProperty>
+			<Style CtrlType="268435456" Description="deplacement des buff/debuff" />
+			<BaseWndProperty WindowID="1020" WindowLeft="36" WindowTop="74" WindowHeight="160" WindowWidth="16">
+				<BackGroundMap BGmap="Slot32.dds" />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" Description="nom cible" />
+			<BaseWndProperty WindowID="2000" WindowLeft="165" WindowTop="25" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" Description="" />
+			<BaseWndProperty WindowID="2010" WindowLeft="165" WindowTop="66" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="67108864" Description="barre PV cible" />
+			<BaseWndProperty WindowID="3000" WindowLeft="119" WindowTop="39" WindowHeight="92" WindowWidth="5">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="693" NorUVTop="175" NorUVWidth="92" NorUVHeight="5" />
+				</BackGroundMap>
+				<ProgressNode>
+					<OffSetUV UVCnt="1">
+						<SOffset-0 x="0" y="6" />
+					</OffSetUV>
+				</ProgressNode>
+			</BaseWndProperty>
+			<Style CtrlType="67108864" Description="barre PM cible" />
+			<BaseWndProperty WindowID="3010" WindowLeft="119" WindowTop="49" WindowHeight="92" WindowWidth="5">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="693" NorUVTop="175" NorUVWidth="92" NorUVHeight="5" />
+				</BackGroundMap>
+				<ProgressNode>
+					<OffSetUV UVCnt="1">
+						<SOffset-0 x="0" y="14" />
+					</OffSetUV>
+				</ProgressNode>
+			</BaseWndProperty>
+			<Style CtrlType="67108864" Description="barre vio cible" />
+			<BaseWndProperty WindowID="3020" WindowLeft="118" WindowTop="58" WindowHeight="94" WindowWidth="7">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="692" NorUVTop="173" NorUVWidth="94" NorUVHeight="7" />
+				</BackGroundMap>
+				<ProgressNode>
+					<OffSetUV UVCnt="1">
+						<SOffset-0 x="0" y="22" />
+					</OffSetUV>
+				</ProgressNode>
+			</BaseWndProperty>
+			<Style CtrlType="33554432" Description="LvL cible" />
+			<BaseWndProperty WindowID="2020" WindowLeft="99" WindowTop="17" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="268435456" Description="icone classe cible" />
+			<BaseWndProperty WindowID="4010" WindowLeft="89" WindowTop="25" WindowHeight="16" WindowWidth="16" Visible="1">
+				<BackGroundMap BGmap="Slot32.dds" />
+			</BaseWndProperty>
+			<Style CtrlType="268435456" Description="Condition de drop TDB" />
+			<BaseWndProperty WindowID="4000" WindowLeft="107" WindowTop="55" WindowHeight="16" WindowWidth="16">
+				<BackGroundMap BGmap="Slot32.dds" />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" Description="compteur PV cible" />
+			<BaseWndProperty WindowID="3100" WindowLeft="165" WindowTop="41" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" Description="compteur PM cible" />
+			<BaseWndProperty WindowID="3200" WindowLeft="165" WindowTop="51" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" Description="compteur barre vio cible" />
+			<BaseWndProperty WindowID="3300" WindowLeft="165" WindowTop="61" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" Description="Buff + Debuff cible 1" />
+			<BaseWndProperty WindowID="8101" WindowTop="105" WindowHeight="16" WindowWidth="16" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" Description="Buff + Debuff cible 2" />
+			<BaseWndProperty WindowID="8102" WindowLeft="16" WindowTop="105" WindowHeight="16" WindowWidth="16" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" Description="Buff + Debuff cible 3" />
+			<BaseWndProperty WindowID="8103" WindowLeft="32" WindowTop="105" WindowHeight="16" WindowWidth="16" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" Description="Buff + Debuff cible 4" />
+			<BaseWndProperty WindowID="8104" WindowLeft="48" WindowTop="105" WindowHeight="16" WindowWidth="16" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" Description="Buff + Debuff cible 5" />
+			<BaseWndProperty WindowID="8105" WindowLeft="64" WindowTop="105" WindowHeight="16" WindowWidth="16" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" Description="Buff + Debuff cible 6" />
+			<BaseWndProperty WindowID="8106" WindowLeft="80" WindowTop="105" WindowHeight="16" WindowWidth="16" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" Description="Buff + Debuff cible 7" />
+			<BaseWndProperty WindowID="8107" WindowLeft="96" WindowTop="105" WindowHeight="16" WindowWidth="16" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" Description="Buff + Debuff cible 8" />
+			<BaseWndProperty WindowID="8108" WindowLeft="112" WindowTop="105" WindowHeight="16" WindowWidth="16" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" Description="Buff + Debuff cible 9" />
+			<BaseWndProperty WindowID="8109" WindowLeft="128" WindowTop="105" WindowHeight="16" WindowWidth="16" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" Description="Buff + Debuff cible 10" />
+			<BaseWndProperty WindowID="8110" WindowLeft="144" WindowTop="105" WindowHeight="16" WindowWidth="16" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="268435456" Description="Logo Reinc" />
+			<BaseWndProperty WindowID="4011" WindowLeft="87" WindowTop="42" WindowHeight="20" WindowWidth="20" Visible="1">
+				<BackGroundMap BGmap="Slot32.dds" />
+			</BaseWndProperty>
+			<Style CtrlType="268435456" />
+			<BaseWndProperty WindowID="4012" WindowLeft="-33" WindowTop="11" WindowHeight="48" WindowWidth="48">
+				<BackGroundMap BGmap="Slot32.dds" />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" Description="" />
+			<BaseWndProperty WindowID="9000" WindowLeft="218" WindowTop="11" WindowHeight="16" WindowWidth="16" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" Description="" />
+			<BaseWndProperty WindowID="9001" WindowLeft="218" WindowTop="27" WindowHeight="16" WindowWidth="16" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" Description="" />
+			<BaseWndProperty WindowID="9002" WindowLeft="218" WindowTop="43" WindowHeight="16" WindowWidth="16" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" Description="" />
+			<BaseWndProperty WindowID="9003" WindowLeft="218" WindowTop="59" WindowHeight="16" WindowWidth="16" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+		</Container_Node>
+	</BaseWndProperty>
+</Root_Node>
