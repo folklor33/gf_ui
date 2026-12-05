@@ -55,7 +55,7 @@
 			<Style CtrlType="67108864" Description="points de charge" />
 			<BaseWndProperty WindowID="5120" WindowLeft="137" WindowTop="53" WindowHeight="112" WindowWidth="5">
 				<BackGroundMap BGmap="main.dds">
-					<NorUV NorUVLeft="408" NorUVTop="173" NorUVWidth="112" NorUVHeight="5" />
+					<NorUV NorUVLeft="408" NorUVTop="155" NorUVWidth="112" NorUVHeight="5" />
 				</BackGroundMap>
 				<ProgressNode>
 					<OffSetUV UVCnt="1">
