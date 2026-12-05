@@ -1,0 +1,164 @@
+<?xml version="1.0" ?>
+<Root_Node UI_File_Name="Target.xml">
+	<Style Style="65536" />
+	<BaseWndProperty WindowID="1" WindowHeight="267" WindowWidth="79">
+		<BackGroundMap BGmap="Slot32.dds" />
+		<Container_Node Child_Cnt="31">
+			<Style CtrlType="268435456" />
+			<BaseWndProperty WindowID="2" WindowLeft="16" WindowHeight="267" WindowWidth="79" Visible="1">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="398" NorUVTop="337" NorUVWidth="267" NorUVHeight="79" />
+				</BackGroundMap>
+			</BaseWndProperty>
+			<Style CtrlType="268435456" />
+			<BaseWndProperty WindowID="3" WindowLeft="-368" WindowTop="82" WindowHeight="1002" WindowWidth="35">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVTop="911" NorUVWidth="1002" NorUVHeight="35" />
+				</BackGroundMap>
+			</BaseWndProperty>
+			<Style CtrlType="268435456" />
+			<BaseWndProperty WindowID="1000" WindowHeight="0" WindowWidth="0">
+				<BackGroundMap BGmap="Slot32.dds" />
+			</BaseWndProperty>
+			<Style CtrlType="268435456" />
+			<BaseWndProperty WindowID="1020" WindowLeft="118" WindowTop="30" WindowHeight="160" WindowWidth="16">
+				<BackGroundMap BGmap="Slot32.dds" />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" />
+			<BaseWndProperty WindowID="2000" WindowLeft="198" WindowTop="25" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" />
+			<BaseWndProperty WindowID="2010" WindowLeft="198" WindowTop="66" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="67108864" />
+			<BaseWndProperty WindowID="3000" WindowLeft="-367" WindowTop="83" WindowHeight="1000" WindowWidth="15">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="1" NorUVTop="930" NorUVWidth="1000" NorUVHeight="15" />
+				</BackGroundMap>
+				<ProgressNode>
+					<OffSetUV UVCnt="1">
+						<SOffset-0 x="0" y="17" />
+					</OffSetUV>
+				</ProgressNode>
+			</BaseWndProperty>
+			<Style CtrlType="67108864" />
+			<BaseWndProperty WindowID="3010" WindowLeft="-367" WindowTop="101" WindowHeight="1000" WindowWidth="15">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVLeft="1" NorUVTop="930" NorUVWidth="1000" NorUVHeight="15" />
+				</BackGroundMap>
+				<ProgressNode>
+					<OffSetUV UVCnt="1">
+						<SOffset-0 x="0" y="33" />
+					</OffSetUV>
+				</ProgressNode>
+			</BaseWndProperty>
+			<Style CtrlType="67108864" />
+			<BaseWndProperty WindowID="3020" WindowLeft="-368" WindowTop="119" WindowHeight="1002" WindowWidth="17">
+				<BackGroundMap BGmap="main.dds">
+					<NorUV NorUVTop="997" NorUVWidth="1002" NorUVHeight="17" />
+				</BackGroundMap>
+				<ProgressNode>
+					<OffSetUV UVCnt="1">
+						<SOffset-0 x="0" y="-18" />
+					</OffSetUV>
+				</ProgressNode>
+			</BaseWndProperty>
+			<Style CtrlType="33554432" />
+			<BaseWndProperty WindowID="2020" WindowLeft="99" WindowTop="17" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16777215" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="268435456" />
+			<BaseWndProperty WindowID="4010" WindowLeft="89" WindowTop="25" WindowHeight="16" WindowWidth="16" Visible="1">
+				<BackGroundMap BGmap="Slot32.dds" />
+			</BaseWndProperty>
+			<Style CtrlType="268435456" />
+			<BaseWndProperty WindowID="4000" WindowLeft="107" WindowTop="55" WindowHeight="16" WindowWidth="16">
+				<BackGroundMap BGmap="Slot32.dds" />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" />
+			<BaseWndProperty WindowID="3100" WindowLeft="-217" WindowTop="91" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="65280" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" />
+			<BaseWndProperty WindowID="3200" WindowLeft="-217" WindowTop="109" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16776960" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="33554432" />
+			<BaseWndProperty WindowID="3300" WindowLeft="-217" WindowTop="127" WindowHeight="0" WindowWidth="0">
+				<BaseCtrlProperty FontColor="16776960" FontStyle="1" />
+				<TextNode TextAlign="1" />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" />
+			<BaseWndProperty WindowID="8101" WindowHeight="16" WindowWidth="16" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" />
+			<BaseWndProperty WindowID="8102" WindowLeft="16" WindowHeight="16" WindowWidth="16" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" />
+			<BaseWndProperty WindowID="8103" WindowLeft="32" WindowHeight="16" WindowWidth="16" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" />
+			<BaseWndProperty WindowID="8104" WindowLeft="48" WindowHeight="16" WindowWidth="16" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" />
+			<BaseWndProperty WindowID="8105" WindowLeft="64" WindowHeight="16" WindowWidth="16" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" />
+			<BaseWndProperty WindowID="8106" WindowLeft="80" WindowHeight="16" WindowWidth="16" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" />
+			<BaseWndProperty WindowID="8107" WindowLeft="96" WindowHeight="16" WindowWidth="16" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" />
+			<BaseWndProperty WindowID="8108" WindowLeft="112" WindowHeight="16" WindowWidth="16" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" />
+			<BaseWndProperty WindowID="8109" WindowLeft="128" WindowHeight="16" WindowWidth="16" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" />
+			<BaseWndProperty WindowID="8110" WindowLeft="144" WindowHeight="16" WindowWidth="16" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="268435456" />
+			<BaseWndProperty WindowID="4011" WindowLeft="87" WindowTop="42" WindowHeight="20" WindowWidth="20" Visible="1">
+				<BackGroundMap BGmap="Slot32.dds" />
+			</BaseWndProperty>
+			<Style CtrlType="268435456" />
+			<BaseWndProperty WindowID="4012" WindowLeft="-33" WindowTop="11" WindowHeight="48" WindowWidth="48">
+				<BackGroundMap BGmap="Slot32.dds" />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" />
+			<BaseWndProperty WindowID="9000" WindowLeft="118" WindowTop="57" WindowHeight="16" WindowWidth="16" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" />
+			<BaseWndProperty WindowID="9001" WindowLeft="134" WindowTop="57" WindowHeight="16" WindowWidth="16" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" />
+			<BaseWndProperty WindowID="9002" WindowLeft="150" WindowTop="57" WindowHeight="16" WindowWidth="16" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+			<Style CtrlType="536870912" />
+			<BaseWndProperty WindowID="9003" WindowLeft="166" WindowTop="57" WindowHeight="16" WindowWidth="16" Visible="1">
+				<SlotNode />
+			</BaseWndProperty>
+		</Container_Node>
+	</BaseWndProperty>
+</Root_Node>
