@@ -1,17 +1,17 @@
 <?xml version="1.0" ?>
 <Root_Node UI_File_Name="BasicChar.xml" Texture_Path="" Screen_X="1024" Screen_Y="768">
     <Style Style="65536" />
-    <BaseWndProperty WindowID="1" WindowText="" WindowLeft="0" WindowTop="0" WindowHeight="500" WindowWidth="113" Visible="1" FixSize="0" Drag="0" Drop="0">
+    <BaseWndProperty WindowID="1" WindowText="" WindowLeft="0" WindowTop="0" WindowHeight="232" WindowWidth="113" Visible="1" FixSize="0" Drag="0" Drop="0">
         <BackGroundMap BGmap="Slot32.dds">
             <NorUV NorUVLeft="8" NorUVTop="9" NorUVWidth="8" NorUVHeight="15" />
         </BackGroundMap>
-        <Container_Node Child_Cnt="60">
+        <Container_Node Child_Cnt="61">
             <Style ParentNode="1" CtrlType="268435456" />
             <BaseWndProperty WindowID="2" WindowText="" WindowLeft="0" WindowTop="0" WindowHeight="232" WindowWidth="92" Visible="1" FixSize="0" Drag="0" Drop="0">
                 <BackGroundMap BGmap="main.dds">
                     <NorUV NorUVLeft="175" NorUVTop="681" NorUVWidth="232" NorUVHeight="92" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="16777215" FontStyle="1" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="16777215" FontStyle="1" />
                 <PictureNode TextureClampMode="0">
                     <ForegroundUV ForegroundUVLeft="0" ForegroundUVTop="0" ForegroundUVWidth="10" ForegroundUVHeight="10" />
                 </PictureNode>
@@ -21,7 +21,7 @@
                 <BackGroundMap BGmap="main.dds">
                     <NorUV NorUVLeft="491" NorUVTop="126" NorUVWidth="92" NorUVHeight="3" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <ProgressNode Max="100" Min="0" cur="100">
                     <OffSetUV UVCnt="7">
                         <SOffset-0 x="0" y="67" />
@@ -39,7 +39,7 @@
                 <BackGroundMap BGmap="main.dds">
                     <NorUV NorUVLeft="491" NorUVTop="139" NorUVWidth="92" NorUVHeight="3" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <ProgressNode Max="100" Min="0" cur="100">
                     <OffSetUV UVCnt="7">
                         <SOffset-0 x="0" y="67" />
@@ -57,7 +57,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="10" NorUVHeight="10" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="16777215" FontStyle="1" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="16777215" FontStyle="1" />
                 <TextNode TextAlign="1" MultiLine="0" />
             </BaseWndProperty>
             <Style ParentNode="2" CtrlType="33554432" />
@@ -65,7 +65,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="10" NorUVHeight="10" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="16777215" FontStyle="1" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="16777215" FontStyle="1" />
                 <TextNode TextAlign="1" MultiLine="0" />
             </BaseWndProperty>
             <Style ParentNode="2" CtrlType="33554432" />
@@ -73,7 +73,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="10" NorUVHeight="10" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="16777215" FontStyle="1" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="16777215" FontStyle="1" />
                 <TextNode TextAlign="1" MultiLine="0" />
             </BaseWndProperty>
             <Style ParentNode="2" CtrlType="33554432" />
@@ -81,7 +81,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="10" NorUVHeight="10" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="16777215" FontStyle="1" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="16777215" FontStyle="1" />
                 <TextNode TextAlign="1" MultiLine="0" />
             </BaseWndProperty>
             <Style ParentNode="2" CtrlType="67108864" />
@@ -89,7 +89,7 @@
                 <BackGroundMap BGmap="main.dds">
                     <NorUV NorUVLeft="491" NorUVTop="149" NorUVWidth="92" NorUVHeight="5" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <ProgressNode Max="5" Min="0" cur="0">
                     <OffSetUV UVCnt="7">
                         <SOffset-0 x="0" y="67" />
@@ -107,7 +107,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="10" NorUVHeight="10" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <PictureNode TextureClampMode="0">
                     <ForegroundUV ForegroundUVLeft="0" ForegroundUVTop="0" ForegroundUVWidth="10" ForegroundUVHeight="10" />
                 </PictureNode>
@@ -117,7 +117,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="10" NorUVHeight="10" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <PictureNode TextureClampMode="0">
                     <ForegroundUV ForegroundUVLeft="0" ForegroundUVTop="0" ForegroundUVWidth="10" ForegroundUVHeight="10" />
                 </PictureNode>
@@ -127,7 +127,7 @@
                 <BackGroundMap BGmap="main.dds">
                     <NorUV NorUVLeft="791" NorUVTop="168" NorUVWidth="16" NorUVHeight="14" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <PictureNode TextureClampMode="0">
                     <ForegroundUV ForegroundUVLeft="0" ForegroundUVTop="0" ForegroundUVWidth="10" ForegroundUVHeight="10" />
                 </PictureNode>
@@ -137,17 +137,17 @@
                 <BackGroundMap BGmap="uiobj02.dds">
                     <NorUV NorUVLeft="541" NorUVTop="327" NorUVWidth="90" NorUVHeight="40" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <PictureNode TextureClampMode="0">
                     <ForegroundUV ForegroundUVLeft="0" ForegroundUVTop="0" ForegroundUVWidth="10" ForegroundUVHeight="10" />
                 </PictureNode>
             </BaseWndProperty>
             <Style ParentNode="9000" CtrlType="33554432" />
-            <BaseWndProperty WindowID="9001" WindowText="Ãdª«´ú¸Õ" WindowLeft="242" WindowTop="7" WindowHeight="63" WindowWidth="16" Visible="1" FixSize="0" Drag="0" Drop="0">
+            <BaseWndProperty WindowID="9001" WindowText="ï¿½dï¿½ï¿½ï¿½ï¿½ï¿½ï¿½" WindowLeft="242" WindowTop="7" WindowHeight="63" WindowWidth="16" Visible="1" FixSize="0" Drag="0" Drop="0">
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="0" NorUVHeight="0" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="16777215" FontStyle="1" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="16777215" FontStyle="1" />
                 <TextNode TextAlign="1" MultiLine="0" />
             </BaseWndProperty>
             <Style ParentNode="9000" CtrlType="67108864" />
@@ -155,7 +155,7 @@
                 <BackGroundMap BGmap="main.dds">
                     <NorUV NorUVLeft="693" NorUVTop="176" NorUVWidth="61" NorUVHeight="5" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="16777215" FontStyle="1" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="16777215" FontStyle="1" />
                 <ProgressNode Max="100" Min="0" cur="80">
                     <OffSetUV UVCnt="7">
                         <SOffset-0 x="0" y="5" />
@@ -173,7 +173,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="0" NorUVHeight="0" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="16777215" FontStyle="1" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="16777215" FontStyle="1" />
                 <TextNode TextAlign="1" MultiLine="0" />
             </BaseWndProperty>
             <Style ParentNode="1" CtrlType="268435456" />
@@ -181,17 +181,17 @@
                 <BackGroundMap BGmap="uiobj02.dds">
                     <NorUV NorUVLeft="541" NorUVTop="327" NorUVWidth="90" NorUVHeight="40" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <PictureNode TextureClampMode="0">
                     <ForegroundUV ForegroundUVLeft="0" ForegroundUVTop="0" ForegroundUVWidth="10" ForegroundUVHeight="10" />
                 </PictureNode>
             </BaseWndProperty>
             <Style ParentNode="9100" CtrlType="33554432" />
-            <BaseWndProperty WindowID="9101" WindowText="Ãdª«´ú¸Õ" WindowLeft="330" WindowTop="7" WindowHeight="63" WindowWidth="16" Visible="1" FixSize="0" Drag="0" Drop="0">
+            <BaseWndProperty WindowID="9101" WindowText="ï¿½dï¿½ï¿½ï¿½ï¿½ï¿½ï¿½" WindowLeft="330" WindowTop="7" WindowHeight="63" WindowWidth="16" Visible="1" FixSize="0" Drag="0" Drop="0">
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="0" NorUVHeight="0" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="16777215" FontStyle="1" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="16777215" FontStyle="1" />
                 <TextNode TextAlign="1" MultiLine="0" />
             </BaseWndProperty>
             <Style ParentNode="9100" CtrlType="67108864" />
@@ -199,7 +199,7 @@
                 <BackGroundMap BGmap="main.dds">
                     <NorUV NorUVLeft="693" NorUVTop="176" NorUVWidth="61" NorUVHeight="5" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="16777215" FontStyle="1" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="16777215" FontStyle="1" />
                 <ProgressNode Max="100" Min="0" cur="0">
                     <OffSetUV UVCnt="7">
                         <SOffset-0 x="0" y="5" />
@@ -217,7 +217,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="0" NorUVHeight="0" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="16777215" FontStyle="1" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="16777215" FontStyle="1" />
                 <TextNode TextAlign="1" MultiLine="0" />
             </BaseWndProperty>
             <Style ParentNode="1" CtrlType="268435456" />
@@ -225,17 +225,17 @@
                 <BackGroundMap BGmap="uiobj02.dds">
                     <NorUV NorUVLeft="541" NorUVTop="327" NorUVWidth="90" NorUVHeight="40" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <PictureNode TextureClampMode="0">
                     <ForegroundUV ForegroundUVLeft="0" ForegroundUVTop="0" ForegroundUVWidth="10" ForegroundUVHeight="10" />
                 </PictureNode>
             </BaseWndProperty>
             <Style ParentNode="9200" CtrlType="33554432" />
-            <BaseWndProperty WindowID="9201" WindowText="Ãdª«´ú¸Õ" WindowLeft="242" WindowTop="47" WindowHeight="63" WindowWidth="16" Visible="1" FixSize="0" Drag="0" Drop="0">
+            <BaseWndProperty WindowID="9201" WindowText="ï¿½dï¿½ï¿½ï¿½ï¿½ï¿½ï¿½" WindowLeft="242" WindowTop="47" WindowHeight="63" WindowWidth="16" Visible="1" FixSize="0" Drag="0" Drop="0">
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="0" NorUVHeight="0" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="16777215" FontStyle="1" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="16777215" FontStyle="1" />
                 <TextNode TextAlign="1" MultiLine="0" />
             </BaseWndProperty>
             <Style ParentNode="9200" CtrlType="67108864" />
@@ -243,7 +243,7 @@
                 <BackGroundMap BGmap="main.dds">
                     <NorUV NorUVLeft="693" NorUVTop="176" NorUVWidth="61" NorUVHeight="5" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="16777215" FontStyle="1" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="16777215" FontStyle="1" />
                 <ProgressNode Max="100" Min="0" cur="0">
                     <OffSetUV UVCnt="7">
                         <SOffset-0 x="0" y="5" />
@@ -261,7 +261,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="0" NorUVHeight="0" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="16777215" FontStyle="1" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="16777215" FontStyle="1" />
                 <TextNode TextAlign="1" MultiLine="0" />
             </BaseWndProperty>
             <Style ParentNode="1" CtrlType="268435456" />
@@ -269,17 +269,17 @@
                 <BackGroundMap BGmap="uiobj02.dds">
                     <NorUV NorUVLeft="541" NorUVTop="327" NorUVWidth="90" NorUVHeight="40" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <PictureNode TextureClampMode="0">
                     <ForegroundUV ForegroundUVLeft="0" ForegroundUVTop="0" ForegroundUVWidth="10" ForegroundUVHeight="10" />
                 </PictureNode>
             </BaseWndProperty>
             <Style ParentNode="9300" CtrlType="33554432" />
-            <BaseWndProperty WindowID="9301" WindowText="Ãdª«´ú¸Õ" WindowLeft="330" WindowTop="47" WindowHeight="63" WindowWidth="16" Visible="1" FixSize="0" Drag="0" Drop="0">
+            <BaseWndProperty WindowID="9301" WindowText="ï¿½dï¿½ï¿½ï¿½ï¿½ï¿½ï¿½" WindowLeft="330" WindowTop="47" WindowHeight="63" WindowWidth="16" Visible="1" FixSize="0" Drag="0" Drop="0">
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="0" NorUVHeight="0" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="16777215" FontStyle="1" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="16777215" FontStyle="1" />
                 <TextNode TextAlign="1" MultiLine="0" />
             </BaseWndProperty>
             <Style ParentNode="9300" CtrlType="67108864" />
@@ -287,7 +287,7 @@
                 <BackGroundMap BGmap="main.dds">
                     <NorUV NorUVLeft="693" NorUVTop="176" NorUVWidth="61" NorUVHeight="5" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="16777215" FontStyle="1" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="16777215" FontStyle="1" />
                 <ProgressNode Max="100" Min="0" cur="0">
                     <OffSetUV UVCnt="7">
                         <SOffset-0 x="0" y="5" />
@@ -305,7 +305,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="0" NorUVHeight="0" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="16777215" FontStyle="1" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="16777215" FontStyle="1" />
                 <TextNode TextAlign="1" MultiLine="0" />
             </BaseWndProperty>
             <Style ParentNode="1" CtrlType="268435456" />
@@ -313,17 +313,17 @@
                 <BackGroundMap BGmap="uiobj02.dds">
                     <NorUV NorUVLeft="541" NorUVTop="327" NorUVWidth="90" NorUVHeight="40" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <PictureNode TextureClampMode="0">
                     <ForegroundUV ForegroundUVLeft="0" ForegroundUVTop="0" ForegroundUVWidth="10" ForegroundUVHeight="10" />
                 </PictureNode>
             </BaseWndProperty>
             <Style ParentNode="9400" CtrlType="33554432" />
-            <BaseWndProperty WindowID="9401" WindowText="Ãdª«´ú¸Õ" WindowLeft="242" WindowTop="87" WindowHeight="63" WindowWidth="16" Visible="1" FixSize="0" Drag="0" Drop="0">
+            <BaseWndProperty WindowID="9401" WindowText="ï¿½dï¿½ï¿½ï¿½ï¿½ï¿½ï¿½" WindowLeft="242" WindowTop="87" WindowHeight="63" WindowWidth="16" Visible="1" FixSize="0" Drag="0" Drop="0">
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="0" NorUVHeight="0" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="16777215" FontStyle="1" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="16777215" FontStyle="1" />
                 <TextNode TextAlign="1" MultiLine="0" />
             </BaseWndProperty>
             <Style ParentNode="9400" CtrlType="67108864" />
@@ -331,7 +331,7 @@
                 <BackGroundMap BGmap="main.dds">
                     <NorUV NorUVLeft="693" NorUVTop="176" NorUVWidth="61" NorUVHeight="5" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="16777215" FontStyle="1" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="16777215" FontStyle="1" />
                 <ProgressNode Max="100" Min="0" cur="0">
                     <OffSetUV UVCnt="7">
                         <SOffset-0 x="0" y="5" />
@@ -349,7 +349,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="0" NorUVHeight="0" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="16777215" FontStyle="1" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="16777215" FontStyle="1" />
                 <TextNode TextAlign="1" MultiLine="0" />
             </BaseWndProperty>
             <Style ParentNode="2" CtrlType="268435456" />
@@ -357,7 +357,7 @@
                 <BackGroundMap BGmap="main.dds">
                     <NorUV NorUVLeft="811" NorUVTop="168" NorUVWidth="16" NorUVHeight="16" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <PictureNode TextureClampMode="0">
                     <ForegroundUV ForegroundUVLeft="0" ForegroundUVTop="0" ForegroundUVWidth="10" ForegroundUVHeight="10" />
                 </PictureNode>
@@ -367,7 +367,7 @@
                 <BackGroundMap BGmap="uiobj01.dds">
                     <NorUV NorUVLeft="2004" NorUVTop="326" NorUVWidth="16" NorUVHeight="16" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <PictureNode TextureClampMode="0">
                     <ForegroundUV ForegroundUVLeft="0" ForegroundUVTop="0" ForegroundUVWidth="10" ForegroundUVHeight="10" />
                 </PictureNode>
@@ -377,7 +377,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="32" NorUVHeight="32" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <SlotNode />
             </BaseWndProperty>
             <Style ParentNode="2" CtrlType="536870912" />
@@ -385,7 +385,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="32" NorUVHeight="32" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <SlotNode />
             </BaseWndProperty>
             <Style ParentNode="2" CtrlType="536870912" />
@@ -393,7 +393,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="32" NorUVHeight="32" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <SlotNode />
             </BaseWndProperty>
             <Style ParentNode="2" CtrlType="536870912" />
@@ -401,7 +401,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="32" NorUVHeight="32" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <SlotNode />
             </BaseWndProperty>
             <Style ParentNode="2" CtrlType="536870912" />
@@ -409,7 +409,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="32" NorUVHeight="32" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <SlotNode />
             </BaseWndProperty>
             <Style ParentNode="2" CtrlType="536870912" />
@@ -417,7 +417,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="32" NorUVHeight="32" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <SlotNode />
             </BaseWndProperty>
             <Style ParentNode="2" CtrlType="536870912" />
@@ -425,7 +425,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="32" NorUVHeight="32" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <SlotNode />
             </BaseWndProperty>
             <Style ParentNode="1" CtrlType="536870912" />
@@ -433,7 +433,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="32" NorUVHeight="32" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <SlotNode />
             </BaseWndProperty>
             <Style ParentNode="1" CtrlType="536870912" />
@@ -441,7 +441,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="32" NorUVHeight="32" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <SlotNode />
             </BaseWndProperty>
             <Style ParentNode="1" CtrlType="536870912" />
@@ -449,7 +449,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="32" NorUVHeight="32" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <SlotNode />
             </BaseWndProperty>
             <Style ParentNode="1" CtrlType="536870912" />
@@ -457,7 +457,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="32" NorUVHeight="32" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <SlotNode />
             </BaseWndProperty>
             <Style ParentNode="1" CtrlType="536870912" />
@@ -465,7 +465,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="32" NorUVHeight="32" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <SlotNode />
             </BaseWndProperty>
             <Style ParentNode="1" CtrlType="536870912" />
@@ -473,7 +473,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="32" NorUVHeight="32" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <SlotNode />
             </BaseWndProperty>
             <Style ParentNode="1" CtrlType="536870912" />
@@ -481,7 +481,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="32" NorUVHeight="32" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <SlotNode />
             </BaseWndProperty>
             <Style ParentNode="1" CtrlType="536870912" />
@@ -489,7 +489,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="32" NorUVHeight="32" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <SlotNode />
             </BaseWndProperty>
             <Style ParentNode="1" CtrlType="536870912" />
@@ -497,7 +497,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="32" NorUVHeight="32" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <SlotNode />
             </BaseWndProperty>
             <Style ParentNode="1" CtrlType="536870912" />
@@ -505,7 +505,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="32" NorUVHeight="32" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <SlotNode />
             </BaseWndProperty>
             <Style ParentNode="1" CtrlType="536870912" />
@@ -513,7 +513,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="32" NorUVHeight="32" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <SlotNode />
             </BaseWndProperty>
             <Style ParentNode="9400" CtrlType="536870912" />
@@ -521,7 +521,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="32" NorUVHeight="32" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <SlotNode />
             </BaseWndProperty>
             <Style ParentNode="9400" CtrlType="536870912" />
@@ -529,7 +529,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="32" NorUVHeight="32" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <SlotNode />
             </BaseWndProperty>
             <Style ParentNode="9000" CtrlType="536870912" />
@@ -537,7 +537,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="32" NorUVHeight="32" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <SlotNode />
             </BaseWndProperty>
             <Style ParentNode="9000" CtrlType="536870912" />
@@ -545,7 +545,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="32" NorUVHeight="32" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <SlotNode />
             </BaseWndProperty>
             <Style ParentNode="1" CtrlType="536870912" />
@@ -553,7 +553,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="32" NorUVHeight="32" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <SlotNode />
             </BaseWndProperty>
             <Style ParentNode="1" CtrlType="536870912" />
@@ -561,7 +561,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="32" NorUVHeight="32" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <SlotNode />
             </BaseWndProperty>
             <Style ParentNode="1" CtrlType="268435456" />
@@ -569,7 +569,7 @@
                 <BackGroundMap BGmap="uiobj15.dds">
                     <NorUV NorUVLeft="1278" NorUVTop="4" NorUVWidth="39" NorUVHeight="39" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <PictureNode TextureClampMode="0">
                     <ForegroundUV ForegroundUVLeft="0" ForegroundUVTop="0" ForegroundUVWidth="10" ForegroundUVHeight="10" />
                 </PictureNode>
@@ -579,7 +579,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="32" NorUVHeight="32" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <SlotNode />
             </BaseWndProperty>
             <Style ParentNode="9200" CtrlType="536870912" />
@@ -587,7 +587,7 @@
                 <BackGroundMap BGmap="Slot32.dds">
                     <NorUV NorUVLeft="0" NorUVTop="0" NorUVWidth="32" NorUVHeight="32" />
                 </BackGroundMap>
-                <BaseCtrlProperty Tips="" FontFace="²Ó©úÅé" FontSize="10" FontColor="0" FontStyle="0" />
+                <BaseCtrlProperty Tips="" FontFace="ï¿½Ó©ï¿½ï¿½ï¿½" FontSize="10" FontColor="0" FontStyle="0" />
                 <SlotNode />
             </BaseWndProperty>
         </Container_Node>
